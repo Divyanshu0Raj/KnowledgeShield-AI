@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Secrets and authentication
+.env
+.env.*
+users.json*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Private data and generated files
+data/
+storage/
+logs/
+*.faiss
